@@ -1,0 +1,13 @@
+as_of,company,metric,value,source_id
+2026-12-03,MU,forward_pe,4.3,S9
+2026-12-03,HYNIX,forward_pe,5.18,S9
+2026-12-03,MU,forward_ps,3.11,S9
+2026-12-03,HYNIX,forward_ps,3.6,S9
+2026-11-20,SAMSUNG,forward_pe,2.5,S10
+2026-11-20,MU,forward_pe,3.8,S10
+2026-11-20,HYNIX_ADS,forward_pe,3.1,S10
+2026-09-30,SAMSUNG,market_value_usd_bn,1374,S24
+2026-09-30,MU,market_value_usd_bn,1237,S24
+2026-09-30,HYNIX,market_value_usd_bn,969,S24
+cycle,DRAM_SECTOR,ev_sales_low,0.7,S18
+cycle,DRAM_SECTOR,ev_sales_high,3.2,S18

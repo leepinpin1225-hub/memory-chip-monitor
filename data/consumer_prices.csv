@@ -1,0 +1,7 @@
+as_of,item,value,unit,change_pct,change_basis,lens,source_id
+2026-11,DDR4 8Gb PC DRAM contract price,28.0,USD,1.8,"MoM %, record high",consumer,S19
+2026-11,128Gb MLC NAND contract price,28.2,USD,-8.0,"MoM %, first fall in 23 months",consumer,S19
+2026-Q4,PC DRAM contract price forecast,,,15.5,"QoQ %, midpoint of 13-18%",consumer,S21
+2026-11,"32GB DDR5-6000 retail kit, US",444.0,USD,,midpoint of 438-450,consumer,S20
+forecast,PC shipments (Gartner),,,-10.4,%,consumer,S20
+forecast,Smartphone shipments (Gartner),,,-8.4,%,consumer,S20

@@ -1,0 +1,9 @@
+event_date,company,event_text,price_move_pct,lens,source_id
+2026-10-22,HYNIX,Solidigm pre-IPO and IPO review discontinued; a US fab for Solidigm is estimated at USD 15-30bn,,liquidity,S14
+2026-10-28,HYNIX,"3Q26: revenue KRW 104.6tn, operating profit KRW 83.3tn, first quarter above KRW 100tn revenue",,sell_side,S4
+2026-10-29,SAMSUNG,3Q26: operating profit KRW 107.4tn; FX cut operating profit by about KRW 10tn vs 2Q,,sell_side,S7
+2026-12-04,SAMSUNG,WSJ: OpenAI ended November about 20% below its internal revenue target; AI selloff,-6.07,liquidity,S13
+2026-12-04,HYNIX,Same day: SK hynix falls with the AI selloff,-6.28,liquidity,S13
+2026-12-04,KOSPI,"KOSPI closes at 5,241.55, ending a six-session winning streak",-5.01,liquidity,S12
+2026-12-09,MU,"Micron can step up buybacks from this date, under its CHIPS Act agreements",,liquidity,S17
+2026-12-17,MU,Fiscal Q1 2027 results; guidance USD 61.5bn +/- 1.5bn revenue,,buy_side,S8

@@ -1,0 +1,397 @@
+{
+ "metrics": {
+  "MU": {
+   "rev_yoy_pct": 379,
+   "op_margin_now": 80.7,
+   "op_margin_year_ago": 32.3,
+   "guide_fq1_27_qoq_pct": 13.4,
+   "buyback_spent_pct_of_fcf": 1.0
+  },
+  "HYNIX": {
+   "rev_yoy_pct": 328,
+   "op_margin_now": 79.7,
+   "op_margin_year_ago": 46.6
+  },
+  "SAMSUNG": {
+   "rev_yoy_pct": 127,
+   "op_margin_now": 55.0,
+   "op_margin_year_ago": 14.2,
+   "ds_share_of_op_pct": 99.2,
+   "ds_op_margin_pct": 72.4
+  }
+ },
+ "quarters": [
+  {
+   "company": "MU",
+   "period": "FQ3 2025",
+   "calendar_quarter": "2025Q2",
+   "currency": "USD",
+   "revenue": 9.301,
+   "op_margin_pct": 23.3,
+   "is_derived": "0"
+  },
+  {
+   "company": "MU",
+   "period": "FQ4 2025",
+   "calendar_quarter": "2025Q3",
+   "currency": "USD",
+   "revenue": 11.315,
+   "op_margin_pct": 32.3,
+   "is_derived": "0"
+  },
+  {
+   "company": "MU",
+   "period": "FQ1 2026",
+   "calendar_quarter": "2025Q4",
+   "currency": "USD",
+   "revenue": 13.643,
+   "op_margin_pct": null,
+   "is_derived": "0"
+  },
+  {
+   "company": "MU",
+   "period": "FQ2 2026",
+   "calendar_quarter": "2026Q1",
+   "currency": "USD",
+   "revenue": 23.86,
+   "op_margin_pct": 67.6,
+   "is_derived": "0"
+  },
+  {
+   "company": "MU",
+   "period": "FQ3 2026",
+   "calendar_quarter": "2026Q2",
+   "currency": "USD",
+   "revenue": 41.456,
+   "op_margin_pct": 80.4,
+   "is_derived": "0"
+  },
+  {
+   "company": "MU",
+   "period": "FQ4 2026",
+   "calendar_quarter": "2026Q3",
+   "currency": "USD",
+   "revenue": 54.229,
+   "op_margin_pct": 80.7,
+   "is_derived": "0"
+  },
+  {
+   "company": "HYNIX",
+   "period": "3Q25",
+   "calendar_quarter": "2025Q3",
+   "currency": "KRW",
+   "revenue": 24.4489,
+   "op_margin_pct": 46.6,
+   "is_derived": "0"
+  },
+  {
+   "company": "HYNIX",
+   "period": "2Q26",
+   "calendar_quarter": "2026Q2",
+   "currency": "KRW",
+   "revenue": 79.3187,
+   "op_margin_pct": 76.3,
+   "is_derived": "0"
+  },
+  {
+   "company": "HYNIX",
+   "period": "3Q26",
+   "calendar_quarter": "2026Q3",
+   "currency": "KRW",
+   "revenue": 104.6155,
+   "op_margin_pct": 79.7,
+   "is_derived": "0"
+  },
+  {
+   "company": "SAMSUNG",
+   "period": "3Q25",
+   "calendar_quarter": "2025Q3",
+   "currency": "KRW",
+   "revenue": 86.1,
+   "op_margin_pct": 14.2,
+   "is_derived": "0"
+  },
+  {
+   "company": "SAMSUNG",
+   "period": "2Q26",
+   "calendar_quarter": "2026Q2",
+   "currency": "KRW",
+   "revenue": 171.3,
+   "op_margin_pct": 52.0,
+   "is_derived": "1"
+  },
+  {
+   "company": "SAMSUNG",
+   "period": "3Q26",
+   "calendar_quarter": "2026Q3",
+   "currency": "KRW",
+   "revenue": 195.3,
+   "op_margin_pct": 55.0,
+   "is_derived": "0"
+  }
+ ],
+ "valuation": [
+  {
+   "as_of": "2026-12-03",
+   "company": "MU",
+   "metric": "forward_pe",
+   "value": "4.3",
+   "source_id": "S9"
+  },
+  {
+   "as_of": "2026-12-03",
+   "company": "HYNIX",
+   "metric": "forward_pe",
+   "value": "5.18",
+   "source_id": "S9"
+  },
+  {
+   "as_of": "2026-12-03",
+   "company": "MU",
+   "metric": "forward_ps",
+   "value": "3.11",
+   "source_id": "S9"
+  },
+  {
+   "as_of": "2026-12-03",
+   "company": "HYNIX",
+   "metric": "forward_ps",
+   "value": "3.6",
+   "source_id": "S9"
+  },
+  {
+   "as_of": "2026-11-20",
+   "company": "SAMSUNG",
+   "metric": "forward_pe",
+   "value": "2.5",
+   "source_id": "S10"
+  },
+  {
+   "as_of": "2026-11-20",
+   "company": "MU",
+   "metric": "forward_pe",
+   "value": "3.8",
+   "source_id": "S10"
+  },
+  {
+   "as_of": "2026-11-20",
+   "company": "HYNIX_ADS",
+   "metric": "forward_pe",
+   "value": "3.1",
+   "source_id": "S10"
+  },
+  {
+   "as_of": "2026-09-30",
+   "company": "SAMSUNG",
+   "metric": "market_value_usd_bn",
+   "value": "1374",
+   "source_id": "S24"
+  },
+  {
+   "as_of": "2026-09-30",
+   "company": "MU",
+   "metric": "market_value_usd_bn",
+   "value": "1237",
+   "source_id": "S24"
+  },
+  {
+   "as_of": "2026-09-30",
+   "company": "HYNIX",
+   "metric": "market_value_usd_bn",
+   "value": "969",
+   "source_id": "S24"
+  },
+  {
+   "as_of": "cycle",
+   "company": "DRAM_SECTOR",
+   "metric": "ev_sales_low",
+   "value": "0.7",
+   "source_id": "S18"
+  },
+  {
+   "as_of": "cycle",
+   "company": "DRAM_SECTOR",
+   "metric": "ev_sales_high",
+   "value": "3.2",
+   "source_id": "S18"
+  }
+ ],
+ "events": [
+  {
+   "event_date": "2026-10-22",
+   "company": "HYNIX",
+   "event_text": "Solidigm pre-IPO and IPO review discontinued; a US fab for Solidigm is estimated at USD 15-30bn",
+   "price_move_pct": "",
+   "lens": "liquidity",
+   "source_id": "S14"
+  },
+  {
+   "event_date": "2026-10-28",
+   "company": "HYNIX",
+   "event_text": "3Q26: revenue KRW 104.6tn, operating profit KRW 83.3tn, first quarter above KRW 100tn revenue",
+   "price_move_pct": "",
+   "lens": "sell_side",
+   "source_id": "S4"
+  },
+  {
+   "event_date": "2026-10-29",
+   "company": "SAMSUNG",
+   "event_text": "3Q26: operating profit KRW 107.4tn; FX cut operating profit by about KRW 10tn vs 2Q",
+   "price_move_pct": "",
+   "lens": "sell_side",
+   "source_id": "S7"
+  },
+  {
+   "event_date": "2026-12-04",
+   "company": "SAMSUNG",
+   "event_text": "WSJ: OpenAI ended November about 20% below its internal revenue target; AI selloff",
+   "price_move_pct": "-6.07",
+   "lens": "liquidity",
+   "source_id": "S13"
+  },
+  {
+   "event_date": "2026-12-04",
+   "company": "HYNIX",
+   "event_text": "Same day: SK hynix falls with the AI selloff",
+   "price_move_pct": "-6.28",
+   "lens": "liquidity",
+   "source_id": "S13"
+  },
+  {
+   "event_date": "2026-12-04",
+   "company": "KOSPI",
+   "event_text": "KOSPI closes at 5,241.55, ending a six-session winning streak",
+   "price_move_pct": "-5.01",
+   "lens": "liquidity",
+   "source_id": "S12"
+  },
+  {
+   "event_date": "2026-12-09",
+   "company": "MU",
+   "event_text": "Micron can step up buybacks from this date, under its CHIPS Act agreements",
+   "price_move_pct": "",
+   "lens": "liquidity",
+   "source_id": "S17"
+  },
+  {
+   "event_date": "2026-12-17",
+   "company": "MU",
+   "event_text": "Fiscal Q1 2027 results; guidance USD 61.5bn +/- 1.5bn revenue",
+   "price_move_pct": "",
+   "lens": "buy_side",
+   "source_id": "S8"
+  }
+ ],
+ "consumer": [
+  {
+   "as_of": "2026-11",
+   "item": "DDR4 8Gb PC DRAM contract price",
+   "value": "28.0",
+   "unit": "USD",
+   "change_pct": "1.8",
+   "change_basis": "MoM %, record high",
+   "lens": "consumer",
+   "source_id": "S19"
+  },
+  {
+   "as_of": "2026-11",
+   "item": "128Gb MLC NAND contract price",
+   "value": "28.2",
+   "unit": "USD",
+   "change_pct": "-8.0",
+   "change_basis": "MoM %, first fall in 23 months",
+   "lens": "consumer",
+   "source_id": "S19"
+  },
+  {
+   "as_of": "2026-Q4",
+   "item": "PC DRAM contract price forecast",
+   "value": "",
+   "unit": "",
+   "change_pct": "15.5",
+   "change_basis": "QoQ %, midpoint of 13-18%",
+   "lens": "consumer",
+   "source_id": "S21"
+  },
+  {
+   "as_of": "2026-11",
+   "item": "32GB DDR5-6000 retail kit, US",
+   "value": "444.0",
+   "unit": "USD",
+   "change_pct": "",
+   "change_basis": "midpoint of 438-450",
+   "lens": "consumer",
+   "source_id": "S20"
+  },
+  {
+   "as_of": "forecast",
+   "item": "PC shipments (Gartner)",
+   "value": "",
+   "unit": "",
+   "change_pct": "-10.4",
+   "change_basis": "%",
+   "lens": "consumer",
+   "source_id": "S20"
+  },
+  {
+   "as_of": "forecast",
+   "item": "Smartphone shipments (Gartner)",
+   "value": "",
+   "unit": "",
+   "change_pct": "-8.4",
+   "change_basis": "%",
+   "lens": "consumer",
+   "source_id": "S20"
+  }
+ ],
+ "liquidity": [
+  {
+   "as_of": "2026-09-03",
+   "company": "MU",
+   "item": "Cash, marketable investments and restricted cash",
+   "value": "73.48",
+   "unit": "USD bn",
+   "source_id": "S16"
+  },
+  {
+   "as_of": "FY2026",
+   "company": "MU",
+   "item": "Adjusted free cash flow",
+   "value": "62.31",
+   "unit": "USD bn",
+   "source_id": "S16"
+  },
+  {
+   "as_of": "FQ4 2026",
+   "company": "MU",
+   "item": "Adjusted free cash flow",
+   "value": "33.2",
+   "unit": "USD bn",
+   "source_id": "S16"
+  },
+  {
+   "as_of": "2026",
+   "company": "MU",
+   "item": "Share repurchase authorisation",
+   "value": "35.16",
+   "unit": "USD bn",
+   "source_id": "S18"
+  },
+  {
+   "as_of": "FY2026",
+   "company": "MU",
+   "item": "Spent on public buybacks",
+   "value": "0.65",
+   "unit": "USD bn",
+   "source_id": "S16"
+  },
+  {
+   "as_of": "2026-10",
+   "company": "HYNIX",
+   "item": "Planned shareholder returns incl. Kioxia gains",
+   "value": "100.0",
+   "unit": "KRW tn",
+   "source_id": "S4"
+  }
+ ]
+}
